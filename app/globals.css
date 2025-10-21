@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; height: 100%; background: #0f1221; color: #e6e6ea; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+main.container { max-width: 980px; margin: 0 auto; padding: 16px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.header h1 { margin: 0; font-size: 24px; }
+.actions { display: flex; gap: 8px; align-items: center; }
+button { background: #6c9cff; border: none; color: white; padding: 8px 12px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+button:hover { filter: brightness(1.05); }
+.github { color: #a0a3ff; text-decoration: none; font-weight: 600; }
+.help { margin: 12px 0; background: #171a2f; border: 1px solid #2b2f55; border-radius: 12px; padding: 12px; }
+.help ul { margin: 0 0 0 18px; }
+.game { margin-top: 12px; border: 1px solid #2b2f55; border-radius: 16px; overflow: hidden; }
+.footer { text-align: center; opacity: 0.7; padding: 16px 0; }
+.canvas-wrap { position: relative; }
+.overlay { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.badge { position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,0.5); color: #fff; padding: 6px 10px; border-radius: 999px; font-size: 12px; border: 1px solid #2b2f55; }
+.score { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.5); color: #fff; padding: 6px 10px; border-radius: 8px; font-weight: 700; border: 1px solid #2b2f55; }
+.win { background: rgba(18, 214, 160, 0.15); border: 1px solid rgba(18, 214, 160, 0.5); color: #aaffde; padding: 10px 14px; border-radius: 12px; font-size: 18px; }
+.hud { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; }
+.hud button { background: #2c315e; border: 1px solid #3b429b; }
